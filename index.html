@@ -1,0 +1,1604 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вузовський Мангал — Справжня шаурма на мангалі в Одесі</title>
+    <meta
+      name="description"
+      content="Справжня шаурма на деревному вугіллі в Одесі (ж/м Вузовський). Соковите м'ясо з димком, хрусткий лаваш та авторські соуси. Швидке замовлення на самовивіз."
+    />
+    <meta property="og:title" content="Вузовський Мангал — Шаурма на мангалі в Одесі" />
+    <meta
+      property="og:description"
+      content="Соковите м'ясо з димком на деревному вугіллі, хрусткий лаваш та авторські соуси на ж/м Вузовський в Одесі."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body id="top" class="bg-[#121212] text-[#F5F5F4] selection:bg-[#FF5722]/30 selection:text-white">
+    <!-- Шапка сайту (3-zone Top Bar Contract) -->
+    <header class="sticky top-0 z-40 h-16 bg-[#121212]/90 backdrop-blur-md border-b border-white/10">
+      <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-8">
+        <!-- Zone 1: Brand wordmark -->
+        <a
+          href="#top"
+          class="font-display text-xl sm:text-2xl font-bold tracking-tight text-[#F5F5F4] hover:text-[#FFA000] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4"
+        >
+          Вузовський Мангал
+        </a>
+
+        <!-- Zone 2: Single-line navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#D4D4D8]" aria-label="Головна навігація">
+          <a
+            href="#menu"
+            class="hover:text-[#F5F5F4] hover:underline decoration-[#FF5722] underline-offset-8 transition-colors whitespace-nowrap shrink-0"
+          >
+            Меню
+          </a>
+          <a
+            href="#why-us"
+            class="hover:text-[#F5F5F4] hover:underline decoration-[#FF5722] underline-offset-8 transition-colors whitespace-nowrap shrink-0"
+          >
+            Чому ми
+          </a>
+          <a
+            href="#contacts"
+            class="hover:text-[#F5F5F4] hover:underline decoration-[#FF5722] underline-offset-8 transition-colors whitespace-nowrap shrink-0"
+          >
+            Контакти
+          </a>
+        </nav>
+
+        <!-- Zone 3: Single Primary Action + Mobile Menu Trigger -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="open-cart-btn"
+            type="button"
+            class="inline-flex items-center gap-2 px-4 py-2 min-h-[40px] rounded-lg bg-[#FF5722] hover:bg-[#E64A19] active:scale-[0.98] text-white text-sm font-semibold transition-all duration-150 whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span class="hidden sm:inline">Замовити на виніс</span>
+            <span class="sm:hidden">Кошик</span>
+            <span id="header-cart-count" class="hidden font-mono-num text-xs bg-black/25 px-1.5 py-0.5 rounded">0</span>
+          </button>
+
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-white/10 bg-[#1E1E1E] text-[#F5F5F4] hover:border-white/25 transition-colors cursor-pointer"
+            aria-label="Відкрити меню навігації"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+          >
+            <svg id="mobile-menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+            <svg id="mobile-menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <div
+        id="mobile-nav-panel"
+        class="hidden md:hidden bg-[#18181B] border-b border-white/10 px-4 py-4 space-y-1"
+      >
+        <a href="#menu" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-[#F5F5F4] hover:bg-white/5">Меню</a>
+        <a href="#why-us" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-[#F5F5F4] hover:bg-white/5">Чому ми</a>
+        <a href="#contacts" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-[#F5F5F4] hover:bg-white/5">Контакти</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Головний екран (Hero Section) -->
+      <section class="relative pt-10 pb-14 lg:pt-16 lg:pb-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+            <!-- Left Content -->
+            <div class="lg:col-span-6 flex flex-col justify-center">
+              <div class="flex flex-wrap items-center gap-2 text-sm text-[#D4D4D8] mb-4">
+                <svg class="w-4 h-4 text-[#FF5722] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+                </svg>
+                <span id="open-status-text" class="font-medium text-[#FFA000]">Працюємо зараз: 10:00 – 22:00</span>
+                <span aria-hidden="true" class="text-white/30">·</span>
+                <span class="text-[#A1A1AA]">Одеса, ж/м Вузовський</span>
+              </div>
+
+              <h1 class="font-display text-[clamp(2.25rem,4.3vw,3.75rem)] font-bold leading-[1.06] tracking-tight text-[#F5F5F4] text-balance mb-5">
+                Справжня шаурма на мангалі на Вузовському
+              </h1>
+
+              <p class="text-base sm:text-lg text-[#D4D4D8] leading-relaxed max-w-xl mb-8">
+                Соковите м'ясо з димком на деревному вугіллі, хрусткий підсмажений лаваш, ранкові одеські овочі та наші фірмові соуси без краплі дешевого майонезу.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4">
+                <a
+                  href="#menu"
+                  class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-xl bg-[#FF5722] hover:bg-[#E64A19] active:scale-[0.98] text-white font-semibold text-base transition-all duration-150 whitespace-nowrap shrink-0"
+                >
+                  <span>Дивитись меню</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+
+                <a
+                  href="tel:+38063030035"
+                  class="inline-flex items-center justify-center gap-2.5 px-5 py-3.5 min-h-[48px] rounded-xl border border-white/15 bg-[#1E1E1E] hover:border-[#FFA000]/60 text-[#F5F5F4] font-medium text-base transition-colors whitespace-nowrap shrink-0"
+                >
+                  <svg class="w-4 h-4 text-[#FFA000]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span class="font-mono-num">+38063030035</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Visual Showcase -->
+            <div class="lg:col-span-6">
+              <div class="relative h-full min-h-[290px] sm:min-h-[380px] rounded-2xl overflow-hidden border border-white/10 bg-gradient-to-br from-[#231915] via-[#1E1E1E] to-[#121212]">
+                <img
+                  src="/src/assets/images/hero_mangal_shawarma_1795545639081.jpg"
+                  alt="Апетитна шаурма на мангалі біля розпеченого деревного вугілля у Вузовському Мангалі"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover lg:absolute lg:inset-0"
+                  onerror="this.style.display='none'"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent pointer-events-none"></div>
+                <div class="relative lg:absolute lg:inset-x-0 lg:bottom-0 p-5 sm:p-6 flex flex-wrap items-end justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-medium text-[#FFA000] mb-1">Біля ТЦ «Вузовський» · Люстдорфська дорога</p>
+                    <p class="text-sm sm:text-base font-semibold text-[#F5F5F4]">Живий вогонь, відкрита кухня та порції від 450 г</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4-column Key Facts Strip -->
+          <div class="mt-12 pt-8 border-t border-white/10 grid grid-cols-2 lg:grid-cols-4 gap-6">
+            <div>
+              <div class="font-mono-num text-xl sm:text-2xl font-semibold text-[#FFA000]">100%</div>
+              <div class="text-sm text-[#D4D4D8] mt-1">Деревне вугілля без електрогрилів</div>
+            </div>
+            <div>
+              <div class="font-mono-num text-xl sm:text-2xl font-semibold text-[#F5F5F4]">450–600 г</div>
+              <div class="text-sm text-[#D4D4D8] mt-1">Щедра порція в хрусткому лаваші</div>
+            </div>
+            <div>
+              <div class="font-mono-num text-xl sm:text-2xl font-semibold text-[#F5F5F4]">7–10 хв</div>
+              <div class="text-sm text-[#D4D4D8] mt-1">Швидке приготування на самовивіз</div>
+            </div>
+            <div>
+              <div class="font-mono-num text-xl sm:text-2xl font-semibold text-[#F5F5F4]">08:00</div>
+              <div class="text-sm text-[#D4D4D8] mt-1">Щоденна закупівля свіжих овочів і м'яса</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Інтерактивне Меню -->
+      <section id="menu" class="py-16 lg:py-20 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+            <div>
+              <p class="text-sm font-medium text-[#FFA000] mb-2">Свіже з вогню</p>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#F5F5F4] tracking-tight">
+                Меню з мангалу
+              </h2>
+            </div>
+
+            <!-- Category Filter Segmented Control -->
+            <div
+              id="menu-filters"
+              class="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-xl bg-[#1E1E1E] border border-white/10"
+              role="tablist"
+              aria-label="Фільтр категорій меню"
+            >
+              <button
+                type="button"
+                data-category="all"
+                role="tab"
+                aria-selected="true"
+                class="filter-btn px-4 py-2 min-h-[40px] rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-[#FF5722] text-white"
+              >
+                Усе
+              </button>
+              <button
+                type="button"
+                data-category="shawarma"
+                role="tab"
+                aria-selected="false"
+                class="filter-btn px-4 py-2 min-h-[40px] rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer text-[#D4D4D8] hover:text-white"
+              >
+                Шаурма
+              </button>
+              <button
+                type="button"
+                data-category="addons"
+                role="tab"
+                aria-selected="false"
+                class="filter-btn px-4 py-2 min-h-[40px] rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer text-[#D4D4D8] hover:text-white"
+              >
+                Додатки до шаурми
+              </button>
+              <button
+                type="button"
+                data-category="drinks"
+                role="tab"
+                aria-selected="false"
+                class="filter-btn px-4 py-2 min-h-[40px] rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer text-[#D4D4D8] hover:text-white"
+              >
+                Напої
+              </button>
+            </div>
+          </div>
+
+          <!-- Menu Grid Container -->
+          <div id="menu-container" class="space-y-12"></div>
+        </div>
+      </section>
+
+      <!-- Блок «Чому наша шаурма особлива» -->
+      <section id="why-us" class="py-16 lg:py-20 border-b border-white/10 bg-[#161616]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl mb-10">
+            <p class="text-sm font-medium text-[#FFA000] mb-2">Наш підхід</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#F5F5F4] tracking-tight text-balance">
+              Чому наша шаурма особлива
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="bg-[#1E1E1E] border border-white/10 rounded-xl p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-11 h-11 rounded-lg bg-[#27272A] border border-white/10 flex items-center justify-center text-[#FF5722]">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+                    </svg>
+                  </div>
+                  <span class="font-mono-num text-xs text-[#A1A1AA]">01</span>
+                </div>
+                <h3 class="font-display text-xl font-semibold text-[#F5F5F4] mb-2">Справжній мангал</h3>
+                <p class="text-sm text-[#D4D4D8] leading-relaxed">
+                  Готуємо виключно на деревному вугіллі, жодних електрогрилів чи газових вертелів. Справжній димок і хрустка скоринка на лаваші.
+                </p>
+              </div>
+            </article>
+
+            <article class="bg-[#1E1E1E] border border-white/10 rounded-xl p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-11 h-11 rounded-lg bg-[#27272A] border border-white/10 flex items-center justify-center text-[#FFA000]">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                      <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                    </svg>
+                  </div>
+                  <span class="font-mono-num text-xs text-[#A1A1AA]">02</span>
+                </div>
+                <h3 class="font-display text-xl font-semibold text-[#F5F5F4] mb-2">Свіжість зранку</h3>
+                <p class="text-sm text-[#D4D4D8] leading-relaxed">
+                  Купуємо охолоджене м'ясо, хрусткі огірки, стиглі томати та ароматну зелень щодня зранку. Жодних вчорашніх заготовок.
+                </p>
+              </div>
+            </article>
+
+            <article class="bg-[#1E1E1E] border border-white/10 rounded-xl p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-11 h-11 rounded-lg bg-[#27272A] border border-white/10 flex items-center justify-center text-[#FF5722]">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+                      <path d="M7 2v20" />
+                      <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />
+                    </svg>
+                  </div>
+                  <span class="font-mono-num text-xs text-[#A1A1AA]">03</span>
+                </div>
+                <h3 class="font-display text-xl font-semibold text-[#F5F5F4] mb-2">Авторські соуси</h3>
+                <p class="text-sm text-[#D4D4D8] leading-relaxed">
+                  Готуємо білий часниковий та томатно-перцевий соуси самостійно за фірмовим рецептом — без дешевого магазинного майонезу.
+                </p>
+              </div>
+            </article>
+
+            <article class="bg-[#1E1E1E] border border-white/10 rounded-xl p-6 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+              <div>
+                <div class="flex items-center justify-between mb-5">
+                  <div class="w-11 h-11 rounded-lg bg-[#27272A] border border-white/10 flex items-center justify-center text-[#FFA000]">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                  </div>
+                  <span class="font-mono-num text-xs text-[#A1A1AA]">04</span>
+                </div>
+                <h3 class="font-display text-xl font-semibold text-[#F5F5F4] mb-2">Готуємо при вас</h3>
+                <p class="text-sm text-[#D4D4D8] leading-relaxed">
+                  Відкритий мангал і прозорий процес збірки. Ви бачите чистоту на кухні, свіжість інгредієнтів і забираєте замовлення за 7–10 хвилин.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Локація та Контакти -->
+      <section id="contacts" class="py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl mb-10">
+            <p class="text-sm font-medium text-[#FFA000] mb-2">Чекаємо на районі</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#F5F5F4] tracking-tight">
+              Локація та контакти
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <!-- Contact Details Card -->
+            <div class="lg:col-span-5 bg-[#1E1E1E] border border-white/10 rounded-2xl p-6 sm:p-8 flex flex-col justify-between gap-8">
+              <div class="space-y-6">
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-lg bg-[#27272A] border border-white/10 flex items-center justify-center text-[#FF5722] shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-medium text-[#A1A1AA] mb-1">Адреса</div>
+                    <p class="text-base font-semibold text-[#F5F5F4]">м. Одеса, Київський район, ж/м Вузовський</p>
+                    <p class="text-sm text-[#D4D4D8] mt-1">Орієнтир — біля ТЦ «Вузовський» / Люстдорфська дорога</p>
+                  </div>
+                </div>
+
+                <div class="h-px bg-white/10"></div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-lg bg-[#27272A] border border-white/10 flex items-center justify-center text-[#FFA000] shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10" />
+                      <polyline points="12 6 12 12 16 14" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-medium text-[#A1A1AA] mb-1">Графік роботи</div>
+                    <p class="text-base font-semibold text-[#F5F5F4]">Щодня з 10:00 до 22:00</p>
+                    <p class="text-sm text-[#D4D4D8] mt-1">Без вихідних та перерв на обід</p>
+                  </div>
+                </div>
+
+                <div class="h-px bg-white/10"></div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-lg bg-[#27272A] border border-white/10 flex items-center justify-center text-[#FF5722] shrink-0 mt-0.5">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                  </div>
+                  <div class="flex-1">
+                    <div class="text-xs font-medium text-[#A1A1AA] mb-1">Телефон для замовлень</div>
+                    <div class="flex flex-wrap items-center gap-3">
+                      <a href="tel:+38063030035" class="font-mono-num text-lg font-semibold text-[#F5F5F4] hover:text-[#FFA000] transition-colors">
+                        +38063030035
+                      </a>
+                      <button
+                        id="copy-phone-btn"
+                        type="button"
+                        class="text-xs font-medium text-[#D4D4D8] hover:text-white px-2.5 py-1 rounded-md bg-white/5 hover:bg-white/10 border border-white/10 transition-colors cursor-pointer"
+                      >
+                        Копіювати
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Quick Messenger Buttons -->
+              <div>
+                <div class="text-xs font-medium text-[#A1A1AA] mb-3">Швидкий зв'язок та соцмережі</div>
+                <div class="grid grid-cols-3 gap-2.5">
+                  <a
+                    href="https://t.me/vuzovskyi_mangal"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 min-h-[44px] rounded-xl bg-[#27272A] hover:bg-[#FF5722] border border-white/10 hover:border-[#FF5722] text-sm font-medium text-[#F5F5F4] transition-colors"
+                  >
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m22 2-7 20-4-9-9-4Z" />
+                      <path d="M22 2 11 13" />
+                    </svg>
+                    <span>Telegram</span>
+                  </a>
+                  <a
+                    href="viber://chat?number=%2B38063030035"
+                    class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 min-h-[44px] rounded-xl bg-[#27272A] hover:bg-[#FF5722] border border-white/10 hover:border-[#FF5722] text-sm font-medium text-[#F5F5F4] transition-colors"
+                  >
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                    </svg>
+                    <span>Viber</span>
+                  </a>
+                  <a
+                    href="https://instagram.com/vuzovskyi_mangal"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 min-h-[44px] rounded-xl bg-[#27272A] hover:bg-[#FF5722] border border-white/10 hover:border-[#FF5722] text-sm font-medium text-[#F5F5F4] transition-colors"
+                  >
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                    </svg>
+                    <span>Instagram</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stylized Map Block -->
+            <div class="lg:col-span-7 bg-[#1E1E1E] border border-white/10 rounded-2xl overflow-hidden flex flex-col">
+              <div class="relative flex-1 min-h-[300px] sm:min-h-[340px] bg-[#141416] overflow-hidden">
+                <!-- Stylized dark vector street map of Vuzovskyi, Odesa -->
+                <svg class="w-full h-full object-cover" viewBox="0 0 760 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема проїзду на ж/м Вузовський, Одеса">
+                  <rect width="760" height="400" fill="#141416" />
+                  <!-- Subtle urban blocks -->
+                  <rect x="40" y="36" width="160" height="90" rx="8" fill="#1C1C1F" />
+                  <rect x="240" y="36" width="185" height="90" rx="8" fill="#1C1C1F" />
+                  <rect x="465" y="36" width="240" height="105" rx="8" fill="#1C1C1F" />
+                  <rect x="40" y="165" width="160" height="120" rx="8" fill="#1C1C1F" />
+                  <rect x="240" y="165" width="185" height="100" rx="8" fill="#232327" stroke="#3F3F46" stroke-width="1" />
+                  <rect x="465" y="185" width="235" height="150" rx="8" fill="#1C1C1F" />
+                  <rect x="40" y="315" width="380" height="55" rx="8" fill="#1C1C1F" />
+
+                  <!-- Secondary streets -->
+                  <path d="M0 146 H760" stroke="#27272A" stroke-width="10" />
+                  <path d="M220 0 V400" stroke="#27272A" stroke-width="10" />
+                  <path d="M445 0 V400" stroke="#27272A" stroke-width="12" />
+                  <path d="M0 295 H445" stroke="#27272A" stroke-width="8" />
+
+                  <!-- Main road: Liustdorfska doroha -->
+                  <path d="M445 0 L470 400" stroke="#3F3F46" stroke-width="20" />
+                  <path d="M445 0 L470 400" stroke="#FFA000" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="10 10" />
+
+                  <!-- Landmark: TC Vuzovskyi -->
+                  <rect x="256" y="182" width="152" height="66" rx="6" fill="#27272A" stroke="#52525B" stroke-width="1" />
+                  <text x="332" y="220" text-anchor="middle" fill="#D4D4D8" font-family="Manrope, sans-serif" font-size="13" font-weight="600">ТЦ «Вузовський»</text>
+
+                  <!-- Street labels -->
+                  <text x="120" y="150" text-anchor="middle" fill="#A1A1AA" font-family="Manrope, sans-serif" font-size="11">вул. Олександра Невського</text>
+                  <text x="332" y="299" text-anchor="middle" fill="#A1A1AA" font-family="Manrope, sans-serif" font-size="11">вул. Шишкіна</text>
+                  <text x="488" y="96" fill="#FFA000" font-family="Manrope, sans-serif" font-size="12" font-weight="600" transform="rotate(86 488 96)">Люстдорфська дорога</text>
+
+                  <!-- Location Marker: Vuzovskyi Mangal -->
+                  <circle cx="430" cy="175" r="36" fill="#FF5722" fill-opacity="0.16" />
+                  <circle cx="430" cy="175" r="22" fill="#FF5722" fill-opacity="0.28" />
+                  <circle cx="430" cy="175" r="10" fill="#FF5722" stroke="#FFFFFF" stroke-width="2.5" />
+
+                  <!-- Marker label box -->
+                  <rect x="448" y="148" width="168" height="44" rx="8" fill="#121212" stroke="#FF5722" stroke-width="1.5" />
+                  <text x="462" y="167" fill="#F5F5F4" font-family="Oswald, sans-serif" font-size="14" font-weight="600">ВУЗОВСЬКИЙ МАНГАЛ</text>
+                  <text x="462" y="183" fill="#FFA000" font-family="Manrope, sans-serif" font-size="11">2 хв від зупинки</text>
+                </svg>
+              </div>
+
+              <div class="p-5 sm:p-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#1E1E1E]">
+                <div>
+                  <p class="text-sm font-semibold text-[#F5F5F4]">Житловий масив Вузовський, біля ТЦ «Вузовський»</p>
+                  <p class="text-xs text-[#A1A1AA] mt-0.5">Зручний під'їзд з Люстдорфської дороги та парковка поруч</p>
+                </div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=%D0%A2%D0%A6+%D0%92%D1%83%D0%B7%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9+%D0%9E%D0%B4%D0%B5%D1%81%D0%B0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 px-5 py-2.5 min-h-[44px] rounded-xl bg-[#FF5722] hover:bg-[#E64A19] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
+                >
+                  <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                  </svg>
+                  <span>Прокласти маршрут у Google Maps</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Підвал (Footer) -->
+    <footer class="border-t border-white/10 bg-[#121212] py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div>
+          <div class="font-display text-xl font-bold text-[#F5F5F4]">Вузовський Мангал</div>
+          <p class="text-sm text-[#D4D4D8] mt-1">Зроблено з любов'ю та димком в Одесі</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6 text-sm text-[#A1A1AA]">
+          <a href="#menu" class="hover:text-[#F5F5F4] transition-colors">Меню</a>
+          <a href="#why-us" class="hover:text-[#F5F5F4] transition-colors">Чому ми</a>
+          <a href="#contacts" class="hover:text-[#F5F5F4] transition-colors">Контакти</a>
+          <span>© 2026 Вузовський Мангал</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Модальне вікно вибору додатків для шаурми -->
+    <div
+      id="customize-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-xs"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="customize-title"
+    >
+      <div class="w-full max-w-lg rounded-2xl bg-[#1E1E1E] border border-white/15 overflow-hidden shadow-2xl">
+        <div class="flex items-center justify-between px-6 py-4 border-b border-white/10">
+          <div>
+            <p class="text-xs font-medium text-[#FFA000]">Налаштування страви</p>
+            <h3 id="customize-title" class="font-display text-2xl font-bold text-[#F5F5F4]"></h3>
+          </div>
+          <button
+            id="close-customize-btn"
+            type="button"
+            class="w-10 h-10 rounded-lg bg-white/5 hover:bg-white/10 flex items-center justify-center text-[#D4D4D8] hover:text-white transition-colors cursor-pointer"
+            aria-label="Закрити вікно"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="p-6 space-y-5">
+          <p id="customize-desc" class="text-sm text-[#D4D4D8] leading-relaxed"></p>
+
+          <div>
+            <div class="text-sm font-semibold text-[#F5F5F4] mb-3">Оберіть додатки всередину (за бажанням):</div>
+            <div id="customize-addons-list" class="space-y-2.5"></div>
+          </div>
+        </div>
+
+        <div class="px-6 py-4 bg-[#18181B] border-t border-white/10 flex items-center justify-between gap-4">
+          <div>
+            <div class="text-xs text-[#A1A1AA]">Разом за порцію</div>
+            <div id="customize-total-price" class="font-mono-num text-xl font-semibold text-[#FFA000]">160 ₴</div>
+          </div>
+          <button
+            id="confirm-customize-btn"
+            type="button"
+            class="px-6 py-3 min-h-[44px] rounded-xl bg-[#FF5722] hover:bg-[#E64A19] text-white text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap shrink-0"
+          >
+            Додати в кошик
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Бічна панель кошика (Cart & Pickup Order Drawer) -->
+    <div
+      id="cart-backdrop"
+      class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-xs transition-opacity"
+      aria-hidden="true"
+    ></div>
+
+    <aside
+      id="cart-drawer"
+      class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-[#18181B] border-l border-white/10 shadow-2xl transform translate-x-full transition-transform duration-200 flex flex-col"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-drawer-title"
+    >
+      <!-- Drawer Header -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/10 shrink-0">
+        <div>
+          <h2 id="cart-drawer-title" class="font-display text-2xl font-bold text-[#F5F5F4]">Ваше замовлення</h2>
+          <p class="text-xs text-[#A1A1AA]">Самовивіз · ж/м Вузовський, біля ТЦ «Вузовський»</p>
+        </div>
+        <button
+          id="close-cart-btn"
+          type="button"
+          class="w-10 h-10 rounded-lg bg-white/5 hover:bg-white/10 flex items-center justify-center text-[#D4D4D8] hover:text-white transition-colors cursor-pointer"
+          aria-label="Закрити кошик"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Drawer Scrollable Content -->
+      <div class="flex-1 overflow-y-auto px-6 py-5 space-y-6">
+        <!-- Empty Cart State -->
+        <div id="cart-empty-state" class="py-12 text-center space-y-4">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-[#27272A] border border-white/10 flex items-center justify-center text-[#FFA000]">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+          </div>
+          <div>
+            <p class="text-base font-semibold text-[#F5F5F4]">Кошик поки порожній</p>
+            <p class="text-sm text-[#A1A1AA] mt-1">Оберіть соковиту шаурму з мангалу або освіжаючий напій з меню.</p>
+          </div>
+          <button
+            id="empty-to-menu-btn"
+            type="button"
+            class="inline-flex items-center justify-center px-5 py-2.5 min-h-[44px] rounded-xl bg-[#FF5722] hover:bg-[#E64A19] text-white text-sm font-semibold transition-colors cursor-pointer"
+          >
+            Перейти до меню
+          </button>
+        </div>
+
+        <!-- Cart Items List -->
+        <div id="cart-items-list" class="space-y-3 hidden"></div>
+
+        <!-- Quick Upsell Drinks inside Cart -->
+        <div id="cart-quick-drinks" class="hidden pt-4 border-t border-white/10">
+          <div class="text-xs font-medium text-[#A1A1AA] mb-2.5">Додати напій до шаурми:</div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-quick-drink="ayran" class="quick-drink-btn px-3 py-1.5 rounded-lg bg-[#27272A] hover:bg-[#323236] border border-white/10 text-xs font-medium text-[#F5F5F4] transition-colors cursor-pointer">
+              + Айран (45 ₴)
+            </button>
+            <button type="button" data-quick-drink="uzvar" class="quick-drink-btn px-3 py-1.5 rounded-lg bg-[#27272A] hover:bg-[#323236] border border-white/10 text-xs font-medium text-[#F5F5F4] transition-colors cursor-pointer">
+              + Узвар (35 ₴)
+            </button>
+          </div>
+        </div>
+
+        <!-- Order Form -->
+        <form id="pickup-form" class="hidden pt-5 border-t border-white/10 space-y-4" novalidate>
+          <div class="text-sm font-semibold text-[#F5F5F4]">Дані для самовивозу</div>
+
+          <div>
+            <label for="customer-name" class="block text-xs font-medium text-[#D4D4D8] mb-1.5">Ваше ім'я</label>
+            <input
+              id="customer-name"
+              type="text"
+              placeholder="Наприклад, Олександр"
+              required
+              class="w-full px-3.5 py-2.5 min-h-[44px] rounded-xl bg-[#121212] border border-white/15 focus:border-[#FF5722] text-sm text-[#F5F5F4] placeholder-[#71717A] transition-colors"
+            />
+          </div>
+
+          <div>
+            <label for="customer-phone" class="block text-xs font-medium text-[#D4D4D8] mb-1.5">Номер телефону</label>
+            <input
+              id="customer-phone"
+              type="tel"
+              placeholder="+380 67 123 45 67"
+              required
+              class="w-full px-3.5 py-2.5 min-h-[44px] rounded-xl bg-[#121212] border border-white/15 focus:border-[#FF5722] text-sm font-mono-num text-[#F5F5F4] placeholder-[#71717A] transition-colors"
+            />
+          </div>
+
+          <div>
+            <label for="customer-note" class="block text-xs font-medium text-[#D4D4D8] mb-1.5">Коментар або час приходу (необов'язково)</label>
+            <input
+              id="customer-note"
+              type="text"
+              placeholder="Буду через 15 хв · без цибулі"
+              class="w-full px-3.5 py-2.5 min-h-[44px] rounded-xl bg-[#121212] border border-white/15 focus:border-[#FF5722] text-sm text-[#F5F5F4] placeholder-[#71717A] transition-colors"
+            />
+          </div>
+
+          <p id="form-error-msg" class="hidden text-xs font-medium text-[#FF8A65]" role="alert"></p>
+        </form>
+
+        <!-- Order Confirmed State -->
+        <div id="order-success-box" class="hidden py-6 space-y-5">
+          <div class="p-5 rounded-2xl bg-[#1E1E1E] border border-[#FFA000]/40 space-y-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-[#FF5722]/20 text-[#FF5722] flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs font-medium text-[#FFA000]">Заявку прийнято</p>
+                <h3 id="success-order-number" class="font-display text-xl font-bold text-[#F5F5F4]">Замовлення №104</h3>
+              </div>
+            </div>
+            <p class="text-sm text-[#D4D4D8] leading-relaxed">
+              Дякуємо! Ми вже передаємо замовлення на мангал. Орієнтовний час готовності — <span class="font-semibold text-white">7–10 хвилин</span>.
+            </p>
+            <div id="success-order-summary" class="pt-3 border-t border-white/10 text-xs text-[#D4D4D8] space-y-1 font-mono-num whitespace-pre-line"></div>
+          </div>
+
+          <button
+            id="new-order-btn"
+            type="button"
+            class="w-full py-3 min-h-[44px] rounded-xl bg-[#27272A] hover:bg-[#323236] border border-white/10 text-sm font-semibold text-[#F5F5F4] transition-colors cursor-pointer"
+          >
+            Сформувати нове замовлення
+          </button>
+        </div>
+      </div>
+
+      <!-- Drawer Footer -->
+      <div id="cart-footer" class="hidden px-6 py-4 bg-[#121212] border-t border-white/10 space-y-3 shrink-0">
+        <div class="flex items-center justify-between">
+          <span class="text-sm text-[#D4D4D8]">До сплати на місці</span>
+          <span id="cart-total-price" class="font-mono-num text-2xl font-semibold text-[#FFA000]">0 ₴</span>
+        </div>
+
+        <button
+          id="submit-order-btn"
+          type="button"
+          class="w-full py-3 min-h-[46px] rounded-xl bg-[#FF5722] hover:bg-[#E64A19] active:scale-[0.99] text-white text-sm font-semibold transition-all cursor-pointer"
+        >
+          Оформити самовивіз
+        </button>
+
+        <button
+          id="copy-order-btn"
+          type="button"
+          class="w-full inline-flex items-center justify-center gap-2 py-2.5 min-h-[42px] rounded-xl bg-[#1E1E1E] hover:bg-[#27272A] border border-white/10 text-xs font-medium text-[#D4D4D8] hover:text-white transition-colors cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          <span>Скопіювати текст замовлення</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div
+      id="toast"
+      class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-[#1E1E1E] border border-[#FFA000]/40 text-sm font-medium text-[#F5F5F4] shadow-xl pointer-events-none opacity-0 translate-y-2 transition-all duration-200 flex items-center gap-2 whitespace-nowrap"
+      role="status"
+      aria-live="polite"
+    >
+      <svg class="w-4 h-4 text-[#FFA000] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 6 9 17l-5-5" />
+      </svg>
+      <span id="toast-text">Додано до замовлення</span>
+    </div>
+
+    <!-- Load compiled Tailwind CSS -->
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Vanilla JavaScript Application Logic -->
+    <script>
+      (() => {
+        const ADDONS = [
+          { id: 'suluguni', name: 'Сир сулугуні', weight: '60 г', price: 25, desc: 'Натуральний молодий сулугуні, що плавиться на гарячому м\'ясі.' },
+          { id: 'mushrooms', name: 'Гриби на мангалі', weight: '70 г', price: 30, desc: 'Свіжі печериці, запечені на деревному вугіллі зі спеціями.' },
+          { id: 'jalapeno', name: 'Халапеньйо', weight: '35 г', price: 20, desc: 'Хрусткі кільця маринованого перцю халапеньйо для гостроти.' },
+          { id: 'fries', name: 'Картопля фрі всередину', weight: '80 г', price: 25, desc: 'Золотиста хрустка картопля фрі, загорнута всередину шаурми.' },
+        ];
+
+        const MENU_ITEMS = [
+          {
+            id: 'classic',
+            category: 'shawarma',
+            categoryLabel: 'Шаурма',
+            name: 'Класична на мангалі',
+            weight: '450 г',
+            price: 160,
+            image: '/src/assets/images/shawarma_classic_1795545639417.jpg',
+            desc: 'Курка на деревному вугіллі, свіжі огірки й томати, хрустка капуста, маринована цибуля та фірмові білий і червоний соуси у підсмаженому лаваші.',
+            customizable: true,
+          },
+          {
+            id: 'double',
+            category: 'shawarma',
+            categoryLabel: 'Шаурма',
+            name: "Подвійне м'ясо",
+            weight: '600 г',
+            price: 210,
+            image: '/src/assets/images/shawarma_double_meat_1795545639333.jpg',
+            desc: 'Подвійна порція соковитої курки з мангалу з ароматом димку, овочі-гриль і свіжа зелень, подвійний часниковий соус — для тих, хто справді зголоднів.',
+            customizable: true,
+          },
+          {
+            id: 'cheese',
+            category: 'shawarma',
+            categoryLabel: 'Шаурма',
+            name: 'Сирна на мангалі',
+            weight: '480 г',
+            price: 185,
+            image: '/src/assets/images/shawarma_cheese_1795545640554.jpg',
+            desc: 'Ароматна курка на вугіллі з розплавленим сиром сулугуні та тягучою моцарелою, свіжими томатами, зеленню та ніжним вершковим соусом.',
+            customizable: true,
+          },
+          {
+            id: 'spicy',
+            category: 'shawarma',
+            categoryLabel: 'Шаурма',
+            name: 'Одеська гостра',
+            weight: '460 г',
+            price: 175,
+            image: '/src/assets/images/shawarma_spicy_1795545641442.jpg',
+            desc: 'Курка з димком, пекучий перець халапеньйо, маринована червона цибуля, кінза, свіжі овочі та авторський пікантний соус чилі-мангал.',
+            customizable: true,
+          },
+          {
+            id: 'addon-suluguni',
+            category: 'addons',
+            categoryLabel: 'Додаток',
+            name: 'Сир сулугуні',
+            weight: '60 г',
+            price: 25,
+            image: '/src/assets/images/grill_addons_1795545641200.jpg',
+            desc: 'Додаткова порція ніжного розплавленого сулугуні до вашої шаурми.',
+            customizable: false,
+          },
+          {
+            id: 'addon-mushrooms',
+            category: 'addons',
+            categoryLabel: 'Додаток',
+            name: 'Гриби на мангалі',
+            weight: '70 г',
+            price: 30,
+            image: '/src/assets/images/grill_addons_1795545641200.jpg',
+            desc: 'Запечені на вугіллі печериці зі спеціями та димним ароматом.',
+            customizable: false,
+          },
+          {
+            id: 'addon-jalapeno',
+            category: 'addons',
+            categoryLabel: 'Додаток',
+            name: 'Перець халапеньйо',
+            weight: '35 г',
+            price: 20,
+            image: '/src/assets/images/grill_addons_1795545641200.jpg',
+            desc: 'Кільця гострого маринованого халапеньйо всередину або окремо.',
+            customizable: false,
+          },
+          {
+            id: 'addon-fries',
+            category: 'addons',
+            categoryLabel: 'Додаток',
+            name: 'Картопля фрі всередину',
+            weight: '80 г',
+            price: 25,
+            image: '/src/assets/images/grill_addons_1795545641200.jpg',
+            desc: 'Хрустка золотава картопля фрі з морською сіллю прямо в лаваш.',
+            customizable: false,
+          },
+          {
+            id: 'ayran',
+            category: 'drinks',
+            categoryLabel: 'Напій',
+            name: 'Айран домашній',
+            weight: '350 мл',
+            price: 45,
+            image: '/src/assets/images/drinks_streetfood_1795545641792.jpg',
+            desc: 'Охолоджений традиційний кисломолочний напій власного приготування зі свіжим кропом та дрібкою солі.',
+            customizable: false,
+          },
+          {
+            id: 'soda',
+            category: 'drinks',
+            categoryLabel: 'Напій',
+            name: 'Кола / Фанта / Спрайт',
+            weight: '330 мл',
+            price: 40,
+            image: '/src/assets/images/drinks_streetfood_1795545641792.jpg',
+            desc: 'Охолоджений газований напій у жерстяній банці 0.33 л. Оберіть улюблений смак.',
+            flavors: ['Кола', 'Фанта', 'Спрайт'],
+            customizable: false,
+          },
+          {
+            id: 'uzvar',
+            category: 'drinks',
+            categoryLabel: 'Напій',
+            name: 'Узвар',
+            weight: '400 мл',
+            price: 35,
+            image: '/src/assets/images/drinks_streetfood_1795545641792.jpg',
+            desc: 'Ароматний домашній узвар із копченої груші, сушених яблук та чорносливу, приємно освіжає.',
+            customizable: false,
+          },
+        ];
+
+        // State
+        let activeCategory = 'all';
+        let cart = [];
+        let selectedFlavor = 'Кола';
+        let activeCustomizeItemId = null;
+        let toastTimer = null;
+
+        // DOM references
+        const menuContainer = document.getElementById('menu-container');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const headerCartCount = document.getElementById('header-cart-count');
+        const openCartBtn = document.getElementById('open-cart-btn');
+        const closeCartBtn = document.getElementById('close-cart-btn');
+        const cartBackdrop = document.getElementById('cart-backdrop');
+        const cartDrawer = document.getElementById('cart-drawer');
+        const cartEmptyState = document.getElementById('cart-empty-state');
+        const cartItemsList = document.getElementById('cart-items-list');
+        const cartQuickDrinks = document.getElementById('cart-quick-drinks');
+        const pickupForm = document.getElementById('pickup-form');
+        const cartFooter = document.getElementById('cart-footer');
+        const cartTotalPrice = document.getElementById('cart-total-price');
+        const emptyToMenuBtn = document.getElementById('empty-to-menu-btn');
+        const submitOrderBtn = document.getElementById('submit-order-btn');
+        const copyOrderBtn = document.getElementById('copy-order-btn');
+        const orderSuccessBox = document.getElementById('order-success-box');
+        const successOrderNumber = document.getElementById('success-order-number');
+        const successOrderSummary = document.getElementById('success-order-summary');
+        const newOrderBtn = document.getElementById('new-order-btn');
+        const formErrorMsg = document.getElementById('form-error-msg');
+        const customerNameInput = document.getElementById('customer-name');
+        const customerPhoneInput = document.getElementById('customer-phone');
+        const customerNoteInput = document.getElementById('customer-note');
+
+        const customizeModal = document.getElementById('customize-modal');
+        const customizeTitle = document.getElementById('customize-title');
+        const customizeDesc = document.getElementById('customize-desc');
+        const customizeAddonsList = document.getElementById('customize-addons-list');
+        const customizeTotalPrice = document.getElementById('customize-total-price');
+        const closeCustomizeBtn = document.getElementById('close-customize-btn');
+        const confirmCustomizeBtn = document.getElementById('confirm-customize-btn');
+
+        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+        const mobileNavPanel = document.getElementById('mobile-nav-panel');
+        const mobileIconOpen = document.getElementById('mobile-menu-icon-open');
+        const mobileIconClose = document.getElementById('mobile-menu-icon-close');
+        const copyPhoneBtn = document.getElementById('copy-phone-btn');
+        const toastEl = document.getElementById('toast');
+        const toastText = document.getElementById('toast-text');
+        const openStatusText = document.getElementById('open-status-text');
+
+        // Check local Odesa/Kyiv time for open status
+        function updateOpenStatus() {
+          try {
+            const now = new Date();
+            const kyivHourStr = new Intl.DateTimeFormat('uk-UA', {
+              timeZone: 'Europe/Kyiv',
+              hour: 'numeric',
+              hour12: false,
+            }).format(now);
+            const hour = parseInt(kyivHourStr, 10);
+            if (!Number.isNaN(hour)) {
+              if (hour >= 10 && hour < 22) {
+                openStatusText.textContent = 'Працюємо зараз: 10:00 – 22:00';
+              } else {
+                openStatusText.textContent = 'Відчиняємось о 10:00 · Графік: 10:00 – 22:00';
+              }
+            }
+          } catch (_) {
+            openStatusText.textContent = 'Працюємо зараз: 10:00 – 22:00';
+          }
+        }
+        updateOpenStatus();
+
+        // Toast helper
+        function showToast(message) {
+          toastText.textContent = message;
+          toastEl.classList.remove('opacity-0', 'translate-y-2');
+          toastEl.classList.add('opacity-100', 'translate-y-0');
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => {
+            toastEl.classList.add('opacity-0', 'translate-y-2');
+            toastEl.classList.remove('opacity-100', 'translate-y-0');
+          }, 2400);
+        }
+
+        // Render product card HTML
+        function createCardHTML(item) {
+          const isSoda = Array.isArray(item.flavors);
+          const flavorSelector = isSoda
+            ? `
+              <div class="flex items-center gap-1.5 mb-4" role="group" aria-label="Оберіть смак напою">
+                ${item.flavors
+                  .map(
+                    (fl) => `
+                  <button
+                    type="button"
+                    data-flavor="${fl}"
+                    class="flavor-btn flex-1 py-1.5 px-2 rounded-lg text-xs font-medium border transition-colors cursor-pointer ${
+                      fl === selectedFlavor
+                        ? 'bg-[#FF5722]/20 border-[#FF5722] text-[#FFA000]'
+                        : 'bg-[#121212] border-white/10 text-[#D4D4D8] hover:border-white/25'
+                    }"
+                  >${fl}</button>
+                `
+                  )
+                  .join('')}
+              </div>
+            `
+            : '';
+
+          const actionButtons = item.customizable
+            ? `
+              <div class="flex items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  data-customize-id="${item.id}"
+                  class="customize-trigger px-3 py-2 min-h-[40px] rounded-xl bg-[#27272A] hover:bg-[#323236] border border-white/10 text-xs font-medium text-[#F5F5F4] transition-colors whitespace-nowrap cursor-pointer"
+                >
+                  + Додатки
+                </button>
+                <button
+                  type="button"
+                  data-add-id="${item.id}"
+                  class="quick-add-trigger px-4 py-2 min-h-[40px] rounded-xl bg-[#FF5722] hover:bg-[#E64A19] active:scale-[0.97] text-xs font-semibold text-white transition-all whitespace-nowrap cursor-pointer"
+                >
+                  У кошик
+                </button>
+              </div>
+            `
+            : `
+              <button
+                type="button"
+                data-add-id="${item.id}"
+                class="quick-add-trigger px-4 py-2 min-h-[40px] rounded-xl bg-[#FF5722] hover:bg-[#E64A19] active:scale-[0.97] text-xs font-semibold text-white transition-all whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                Додати
+              </button>
+            `;
+
+          return `
+            <article class="group bg-[#1E1E1E] border border-white/10 rounded-2xl overflow-hidden flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+              <div>
+                <div class="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-[#261B17] via-[#1C1C1F] to-[#121212]">
+                  <img
+                    src="${item.image}"
+                    alt="${item.name}"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                    onerror="this.style.display='none'"
+                  />
+                </div>
+                <div class="p-5 pb-4">
+                  <div class="flex items-center gap-2 text-xs text-[#A1A1AA] mb-1.5">
+                    <span>${item.categoryLabel}</span>
+                    <span aria-hidden="true">·</span>
+                    <span class="font-mono-num">${item.weight}</span>
+                  </div>
+                  <h3 class="font-display text-xl font-semibold text-[#F5F5F4] tracking-wide mb-2">
+                    ${item.name}
+                  </h3>
+                  <p class="text-sm text-[#D4D4D8] leading-relaxed">
+                    ${item.desc}
+                  </p>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-2">
+                ${flavorSelector}
+                <div class="pt-3 border-t border-white/10 flex items-center justify-between gap-3">
+                  <div class="font-mono-num text-xl font-semibold text-[#FFA000] whitespace-nowrap">
+                    ${item.category === 'addons' ? '+' : ''}${item.price} ₴
+                  </div>
+                  ${actionButtons}
+                </div>
+              </div>
+            </article>
+          `;
+        }
+
+        // Render compact Add-on row card when viewing 'all' or 'addons'
+        function createAddonCompactCardHTML(item) {
+          return `
+            <article class="bg-[#1E1E1E] border border-white/10 rounded-xl p-5 flex flex-col justify-between gap-4 transition-transform duration-200 hover:-translate-y-0.5">
+              <div>
+                <div class="flex items-center justify-between gap-2 text-xs text-[#A1A1AA] mb-1.5">
+                  <span>Додаток до шаурми</span>
+                  <span class="font-mono-num">${item.weight}</span>
+                </div>
+                <h3 class="font-display text-lg font-semibold text-[#F5F5F4] mb-1.5">${item.name}</h3>
+                <p class="text-sm text-[#D4D4D8] leading-relaxed">${item.desc}</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between gap-3">
+                <span class="font-mono-num text-lg font-semibold text-[#FFA000]">+${item.price} ₴</span>
+                <button
+                  type="button"
+                  data-add-id="${item.id}"
+                  class="quick-add-trigger px-4 py-2 min-h-[40px] rounded-xl bg-[#27272A] hover:bg-[#FF5722] border border-white/10 hover:border-[#FF5722] text-xs font-semibold text-white transition-colors whitespace-nowrap cursor-pointer"
+                >
+                  Додати окремо
+                </button>
+              </div>
+            </article>
+          `;
+        }
+
+        // Render Menu based on activeCategory
+        function renderMenu() {
+          const shawarmas = MENU_ITEMS.filter((i) => i.category === 'shawarma');
+          const addons = MENU_ITEMS.filter((i) => i.category === 'addons');
+          const drinks = MENU_ITEMS.filter((i) => i.category === 'drinks');
+
+          let html = '';
+
+          if (activeCategory === 'all') {
+            html += `
+              <div>
+                <div class="flex items-baseline justify-between mb-5">
+                  <h3 class="font-display text-2xl font-semibold text-[#F5F5F4]">Шаурма на вугіллі</h3>
+                  <span class="text-xs font-mono-num text-[#A1A1AA]">4 позиції</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                  ${shawarmas.map(createCardHTML).join('')}
+                </div>
+              </div>
+
+              <div>
+                <div class="flex items-baseline justify-between mb-5">
+                  <h3 class="font-display text-2xl font-semibold text-[#F5F5F4]">Додатки до шаурми</h3>
+                  <span class="text-xs font-mono-num text-[#A1A1AA]">Оберіть при замовленні або окремо</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                  ${addons.map(createAddonCompactCardHTML).join('')}
+                </div>
+              </div>
+
+              <div>
+                <div class="flex items-baseline justify-between mb-5">
+                  <h3 class="font-display text-2xl font-semibold text-[#F5F5F4]">Холодні напої</h3>
+                  <span class="text-xs font-mono-num text-[#A1A1AA]">3 позиції</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                  ${drinks.map(createCardHTML).join('')}
+                </div>
+              </div>
+            `;
+          } else if (activeCategory === 'shawarma') {
+            html = `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">${shawarmas.map(createCardHTML).join('')}</div>`;
+          } else if (activeCategory === 'addons') {
+            html = `
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+                <div class="lg:col-span-4 rounded-2xl overflow-hidden border border-white/10 bg-[#1E1E1E] min-h-[240px]">
+                  <img
+                    src="/src/assets/images/grill_addons_1795545641200.jpg"
+                    alt="Додатки до шаурми: гриби на мангалі, картопля фрі, сулугуні та халапеньйо"
+                    referrerpolicy="no-referrer"
+                    class="w-full h-full object-cover"
+                    onerror="this.style.display='none'"
+                  />
+                </div>
+                <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  ${addons.map(createAddonCompactCardHTML).join('')}
+                </div>
+              </div>
+            `;
+          } else if (activeCategory === 'drinks') {
+            html = `<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">${drinks.map(createCardHTML).join('')}</div>`;
+          }
+
+          menuContainer.innerHTML = html;
+        }
+
+        // Filter Tab Click
+        filterButtons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCategory = btn.dataset.category;
+            filterButtons.forEach((b) => {
+              const isActive = b.dataset.category === activeCategory;
+              b.setAttribute('aria-selected', String(isActive));
+              if (isActive) {
+                b.className = 'filter-btn px-4 py-2 min-h-[40px] rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-[#FF5722] text-white';
+              } else {
+                b.className = 'filter-btn px-4 py-2 min-h-[40px] rounded-lg text-sm font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer text-[#D4D4D8] hover:text-white';
+              }
+            });
+            renderMenu();
+          });
+        });
+
+        // Add Item to Cart
+        function addToCart(itemId, addonIds = [], flavor = null) {
+          const item = MENU_ITEMS.find((i) => i.id === itemId);
+          if (!item) return;
+
+          const chosenAddons = addonIds
+            .map((id) => ADDONS.find((a) => a.id === id))
+            .filter(Boolean);
+
+          const addonsPrice = chosenAddons.reduce((sum, a) => sum + a.price, 0);
+          const unitPrice = item.price + addonsPrice;
+          const displayFlavor = flavor || (Array.isArray(item.flavors) ? selectedFlavor : null);
+
+          const key = `${item.id}|${chosenAddons.map((a) => a.id).sort().join(',')}|${displayFlavor || ''}`;
+          const existing = cart.find((c) => c.key === key);
+
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            cart.push({
+              key,
+              id: item.id,
+              name: displayFlavor ? `${item.name.split('/')[0].trim()} (${displayFlavor})` : item.name,
+              baseName: item.name,
+              weight: item.weight,
+              unitPrice,
+              addons: chosenAddons,
+              flavor: displayFlavor,
+              qty: 1,
+            });
+          }
+
+          // Reset order confirmation state if adding new items
+          orderSuccessBox.classList.add('hidden');
+          renderCart();
+          showToast(`Додано: ${displayFlavor ? displayFlavor : item.name}`);
+        }
+
+        // Open Customization Modal
+        function openCustomizeModal(itemId) {
+          const item = MENU_ITEMS.find((i) => i.id === itemId);
+          if (!item) return;
+          activeCustomizeItemId = itemId;
+
+          customizeTitle.textContent = `${item.name} · ${item.weight}`;
+          customizeDesc.textContent = item.desc;
+
+          customizeAddonsList.innerHTML = ADDONS.map(
+            (addon) => `
+              <label class="flex items-center justify-between gap-3 p-3 rounded-xl bg-[#121212] border border-white/10 hover:border-white/25 cursor-pointer transition-colors">
+                <div class="flex items-center gap-3">
+                  <input
+                    type="checkbox"
+                    value="${addon.id}"
+                    data-price="${addon.price}"
+                    class="addon-checkbox w-4 h-4 accent-[#FF5722] rounded cursor-pointer"
+                  />
+                  <div>
+                    <div class="text-sm font-medium text-[#F5F5F4]">${addon.name}</div>
+                    <div class="text-xs text-[#A1A1AA]">${addon.weight}</div>
+                  </div>
+                </div>
+                <span class="font-mono-num text-sm font-semibold text-[#FFA000]">+${addon.price} ₴</span>
+              </label>
+            `
+          ).join('');
+
+          updateCustomizeTotal();
+          customizeModal.classList.remove('hidden');
+          customizeModal.classList.add('flex');
+        }
+
+        function closeCustomizeModal() {
+          customizeModal.classList.add('hidden');
+          customizeModal.classList.remove('flex');
+          activeCustomizeItemId = null;
+        }
+
+        function updateCustomizeTotal() {
+          const item = MENU_ITEMS.find((i) => i.id === activeCustomizeItemId);
+          if (!item) return;
+          const checkboxes = customizeAddonsList.querySelectorAll('.addon-checkbox:checked');
+          let extra = 0;
+          checkboxes.forEach((cb) => {
+            extra += parseInt(cb.dataset.price || '0', 10);
+          });
+          customizeTotalPrice.textContent = `${item.price + extra} ₴`;
+        }
+
+        customizeAddonsList.addEventListener('change', updateCustomizeTotal);
+        closeCustomizeBtn.addEventListener('click', closeCustomizeModal);
+        customizeModal.addEventListener('click', (e) => {
+          if (e.target === customizeModal) closeCustomizeModal();
+        });
+        confirmCustomizeBtn.addEventListener('click', () => {
+          if (!activeCustomizeItemId) return;
+          const selected = Array.from(customizeAddonsList.querySelectorAll('.addon-checkbox:checked')).map(
+            (cb) => cb.value
+          );
+          addToCart(activeCustomizeItemId, selected);
+          closeCustomizeModal();
+        });
+
+        // Menu Container Event Delegation
+        menuContainer.addEventListener('click', (e) => {
+          const flavorBtn = e.target.closest('.flavor-btn');
+          if (flavorBtn) {
+            selectedFlavor = flavorBtn.dataset.flavor;
+            renderMenu();
+            return;
+          }
+
+          const customizeBtn = e.target.closest('.customize-trigger');
+          if (customizeBtn) {
+            openCustomizeModal(customizeBtn.dataset.customizeId);
+            return;
+          }
+
+          const addBtn = e.target.closest('.quick-add-trigger');
+          if (addBtn) {
+            addToCart(addBtn.dataset.addId);
+          }
+        });
+
+        // Render Cart Drawer
+        function renderCart() {
+          const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+          const totalPrice = cart.reduce((sum, item) => sum + item.unitPrice * item.qty, 0);
+
+          if (totalCount > 0) {
+            headerCartCount.textContent = String(totalCount);
+            headerCartCount.classList.remove('hidden');
+          } else {
+            headerCartCount.classList.add('hidden');
+          }
+
+          const isSuccessVisible = !orderSuccessBox.classList.contains('hidden');
+
+          if (cart.length === 0 && !isSuccessVisible) {
+            cartEmptyState.classList.remove('hidden');
+            cartItemsList.classList.add('hidden');
+            cartQuickDrinks.classList.add('hidden');
+            pickupForm.classList.add('hidden');
+            cartFooter.classList.add('hidden');
+            return;
+          }
+
+          if (isSuccessVisible) {
+            cartEmptyState.classList.add('hidden');
+            cartItemsList.classList.add('hidden');
+            cartQuickDrinks.classList.add('hidden');
+            pickupForm.classList.add('hidden');
+            cartFooter.classList.add('hidden');
+            return;
+          }
+
+          cartEmptyState.classList.add('hidden');
+          cartItemsList.classList.remove('hidden');
+          cartQuickDrinks.classList.remove('hidden');
+          pickupForm.classList.remove('hidden');
+          cartFooter.classList.remove('hidden');
+
+          cartItemsList.innerHTML = cart
+            .map((item, idx) => {
+              const addonsText =
+                item.addons && item.addons.length > 0
+                  ? `<p class="text-xs text-[#FFA000] mt-1">+ ${item.addons.map((a) => a.name).join(', ')}</p>`
+                  : '';
+
+              return `
+                <div class="p-4 rounded-xl bg-[#1E1E1E] border border-white/10 space-y-3">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <div class="text-sm font-semibold text-[#F5F5F4]">${item.name}</div>
+                      <div class="text-xs text-[#A1A1AA] font-mono-num">${item.weight} · ${item.unitPrice} ₴/шт</div>
+                      ${addonsText}
+                    </div>
+                    <button
+                      type="button"
+                      data-remove-idx="${idx}"
+                      class="remove-cart-item p-1.5 rounded-lg text-[#A1A1AA] hover:text-[#FF8A65] hover:bg-white/5 transition-colors cursor-pointer"
+                      aria-label="Видалити позицію"
+                    >
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 6h18" />
+                        <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
+                        <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="flex items-center justify-between pt-2 border-t border-white/10">
+                    <div class="inline-flex items-center gap-1 rounded-lg bg-[#121212] border border-white/10 p-1">
+                      <button
+                        type="button"
+                        data-dec-idx="${idx}"
+                        class="dec-qty-btn w-7 h-7 rounded flex items-center justify-center text-[#D4D4D8] hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+                        aria-label="Зменшити кількість"
+                      >
+                        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/></svg>
+                      </button>
+                      <span class="font-mono-num text-sm font-semibold px-2.5 text-[#F5F5F4]">${item.qty}</span>
+                      <button
+                        type="button"
+                        data-inc-idx="${idx}"
+                        class="inc-qty-btn w-7 h-7 rounded flex items-center justify-center text-[#D4D4D8] hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
+                        aria-label="Збільшити кількість"
+                      >
+                        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                      </button>
+                    </div>
+                    <span class="font-mono-num text-base font-semibold text-[#F5F5F4]">${item.unitPrice * item.qty} ₴</span>
+                  </div>
+                </div>
+              `;
+            })
+            .join('');
+
+          cartTotalPrice.textContent = `${totalPrice} ₴`;
+        }
+
+        // Cart Stepper & Remove Handlers
+        cartItemsList.addEventListener('click', (e) => {
+          const decBtn = e.target.closest('.dec-qty-btn');
+          if (decBtn) {
+            const idx = parseInt(decBtn.dataset.decIdx, 10);
+            if (cart[idx]) {
+              if (cart[idx].qty > 1) {
+                cart[idx].qty -= 1;
+              } else {
+                cart.splice(idx, 1);
+              }
+              renderCart();
+            }
+            return;
+          }
+
+          const incBtn = e.target.closest('.inc-qty-btn');
+          if (incBtn) {
+            const idx = parseInt(incBtn.dataset.incIdx, 10);
+            if (cart[idx]) {
+              cart[idx].qty += 1;
+              renderCart();
+            }
+            return;
+          }
+
+          const remBtn = e.target.closest('.remove-cart-item');
+          if (remBtn) {
+            const idx = parseInt(remBtn.dataset.removeIdx, 10);
+            cart.splice(idx, 1);
+            renderCart();
+          }
+        });
+
+        // Quick Drinks inside Cart
+        cartQuickDrinks.addEventListener('click', (e) => {
+          const btn = e.target.closest('.quick-drink-btn');
+          if (btn) {
+            addToCart(btn.dataset.quickDrink);
+          }
+        });
+
+        // Drawer Open / Close
+        function openCart() {
+          cartBackdrop.classList.remove('hidden');
+          cartDrawer.classList.remove('translate-x-full');
+          document.body.style.overflow = 'hidden';
+        }
+
+        function closeCart() {
+          cartBackdrop.classList.add('hidden');
+          cartDrawer.classList.add('translate-x-full');
+          document.body.style.overflow = '';
+        }
+
+        openCartBtn.addEventListener('click', openCart);
+        closeCartBtn.addEventListener('click', closeCart);
+        cartBackdrop.addEventListener('click', closeCart);
+        emptyToMenuBtn.addEventListener('click', () => {
+          closeCart();
+          document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Format Order Text
+        function buildOrderSummaryText(includeCustomer = true) {
+          const lines = ['Замовлення на самовивіз — Вузовський Мангал'];
+          cart.forEach((item, index) => {
+            const addonsStr =
+              item.addons && item.addons.length > 0
+                ? ` (+ ${item.addons.map((a) => a.name).join(', ')})`
+                : '';
+            lines.push(`${index + 1}. ${item.name}${addonsStr} × ${item.qty} = ${item.unitPrice * item.qty} ₴`);
+          });
+          const total = cart.reduce((sum, i) => sum + i.unitPrice * i.qty, 0);
+          lines.push(`Разом: ${total} ₴`);
+
+          if (includeCustomer) {
+            const nameVal = customerNameInput.value.trim();
+            const phoneVal = customerPhoneInput.value.trim();
+            const noteVal = customerNoteInput.value.trim();
+            if (nameVal) lines.push(`Ім'я: ${nameVal}`);
+            if (phoneVal) lines.push(`Телефон: ${phoneVal}`);
+            if (noteVal) lines.push(`Коментар: ${noteVal}`);
+          }
+          return lines.join('\n');
+        }
+
+        // Copy Order Text
+        copyOrderBtn.addEventListener('click', async () => {
+          if (cart.length === 0) return;
+          const text = buildOrderSummaryText(true);
+          try {
+            await navigator.clipboard.writeText(text);
+            showToast('Текст замовлення скопійовано!');
+          } catch (_) {
+            showToast('Не вдалося скопіювати автоматично');
+          }
+        });
+
+        // Submit Pickup Order
+        submitOrderBtn.addEventListener('click', () => {
+          if (cart.length === 0) return;
+          const nameVal = customerNameInput.value.trim();
+          const phoneVal = customerPhoneInput.value.trim();
+          const digits = phoneVal.replace(/\D/g, '');
+
+          if (nameVal.length < 2) {
+            formErrorMsg.textContent = 'Будь ласка, вкажіть ваше ім’я (мінімум 2 літери).';
+            formErrorMsg.classList.remove('hidden');
+            customerNameInput.focus();
+            return;
+          }
+
+          if (digits.length < 9) {
+            formErrorMsg.textContent = 'Вкажіть коректний номер телефону для підтвердження.';
+            formErrorMsg.classList.remove('hidden');
+            customerPhoneInput.focus();
+            return;
+          }
+
+          formErrorMsg.classList.add('hidden');
+          const orderNum = Math.floor(100 + Math.random() * 899);
+          successOrderNumber.textContent = `Замовлення №${orderNum}`;
+          successOrderSummary.textContent = buildOrderSummaryText(true);
+
+          cart = [];
+          orderSuccessBox.classList.remove('hidden');
+          renderCart();
+          showToast(`Замовлення №${orderNum} оформлено!`);
+        });
+
+        newOrderBtn.addEventListener('click', () => {
+          orderSuccessBox.classList.add('hidden');
+          customerNoteInput.value = '';
+          renderCart();
+          closeCart();
+          document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Copy Phone in Contacts
+        copyPhoneBtn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText('+38063030035');
+            showToast('Номер телефону скопійовано');
+          } catch (_) {
+            showToast('+38063030035');
+          }
+        });
+
+        // Mobile Nav Toggle
+        function setMobileMenu(open) {
+          mobileMenuToggle.setAttribute('aria-expanded', String(open));
+          mobileNavPanel.classList.toggle('hidden', !open);
+          mobileIconOpen.classList.toggle('hidden', open);
+          mobileIconClose.classList.toggle('hidden', !open);
+        }
+
+        mobileMenuToggle.addEventListener('click', () => {
+          const isOpen = mobileMenuToggle.getAttribute('aria-expanded') === 'true';
+          setMobileMenu(!isOpen);
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => setMobileMenu(false));
+        });
+
+        // Escape Key closes modals/drawer
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            if (!customizeModal.classList.contains('hidden')) closeCustomizeModal();
+            if (!cartDrawer.classList.contains('translate-x-full')) closeCart();
+            setMobileMenu(false);
+          }
+        });
+
+        // Initial Render
+        renderMenu();
+        renderCart();
+      })();
+    </script>
+  </body>
+</html>

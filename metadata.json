@@ -1,0 +1,8 @@
+{
+  "name": "Вузовський Мангал",
+  "description": "Справжня шаурма на деревному вугіллі в Одесі (ж/м Вузовський). Онлайн-меню та швидке замовлення на самовивіз.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
